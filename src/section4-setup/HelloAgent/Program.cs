@@ -6,7 +6,7 @@ using System.ClientModel;
 
 // 1. Define the variables we extracted from Microsoft Foundry
 var endpoint = Environment.GetEnvironmentVariable("AZURE_OPENAI_ENDPOINT") ?? throw new InvalidOperationException("AZURE_OPENAI_ENDPOINT is not set.");
-var model = Environment.GetEnvironmentVariable("AZURE_OPENAI_DEPLOYMENT_NAME") ?? "gpt-5-mini";
+var model = Environment.GetEnvironmentVariable("AZURE_OPENAI_DEPLOYMENT_NAME") ?? "gpt-5.4-mini";
 
 // 2. Create the Agent using MAF
 AIAgent agent = new AzureOpenAIClient(
